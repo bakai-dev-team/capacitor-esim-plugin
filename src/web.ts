@@ -7,4 +7,7 @@ export class EsimWeb extends WebPlugin implements EsimPlugin {
     console.log('ECHO', options);
     return options;
   }
+  async isAvailable(): Promise<{ isAvailable: boolean }> {
+    return { isAvailable: false };
+  }
 }
